@@ -10,7 +10,7 @@ jobs:
         run: |
           GV='Googlebot-Video/1.0'
           echo "::notice title=BUILD::$(curl -s https://eranchief.com/__build)"
-          for v in /jaffa-15-years/video/journey-sound-web.mp4 /jaffa-15-years/video/journey-sound-en-web.mp4 /assets/film/the-city-below-web.mp4 /assets/film/the-scarlet-thread-web.mp4 /assets/film/chain-reaction-web.mp4; do
+          for v in /jaffa-15-years/video/journey-sound-web.mp4 /films/the-city-below.mp4 /films/the-scarlet-thread.mp4 /films/chain-reaction.mp4 /films/golden-hour.mp4 /films/wet-paint.mp4 /films/she-called-the-rain.mp4; do
             h=$(curl -s -I -A "$GV" "https://eranchief.com$v" | grep -i -E '^(HTTP|content-type|content-length|accept-ranges|cache-control)' | tr '\r\n' '  ')
             rg=$(curl -s -D /tmp/h -o /dev/null -w '%{http_code} bytes=%{size_download}' -r 0-1023 -A "$GV" "https://eranchief.com$v")
             cr=$(grep -i '^content-range' /tmp/h | tr -d '\r')
