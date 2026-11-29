@@ -621,7 +621,7 @@ await mkdir('dist/client/about',{recursive:true}); await writeFile('dist/client/
 // Press kit (English) — facts, bio, downloadable images and contact for editors, curators and partners.
 const pressKitUrl=`${site}/press-kit/`;
 const pressKitImages=[
-  {file:'late_ground_contact.jpg',title:'Ground Contact',note:'More than 10,000 reactions on Us&Art (2024). Super Premium edition of 7.'},
+  {file:'late_ground_contact.jpg',title:'Ground Contact',note:'About 40,500 likes on Us&Art (2024). Super Premium edition of 7.'},
   {file:'press-kit-after-the-rain.jpg',title:'After the Rain',note:'Rothschild Boulevard, Tel Aviv, reflected in a puddle. Super Premium edition of 7.'},
   {file:'work_162_between_two_gravities.jpg',title:'Between Two Gravities',note:'A dancer between the sky and its reflection. Super Premium edition of 7.'},
   {file:'late_defying_gravity.jpg',title:'Defying Gravity',note:'A dancer at the waterline, Tel Aviv hotel line behind her. Edition of 25.'},
@@ -648,7 +648,7 @@ const pressKitHtml=`<!doctype html><html lang="en"><head>${commonHead('CHIEF —
 <li><strong>17 years, iPhone only.</strong> Shot and edited on iPhone since his first device; no DSLR, no studio.</li>
 <li><strong>Tel Aviv is the subject.</strong> The shoreline, Rothschild Boulevard after the rain, Habima Square, the hotel line at sunset.</li>
 <li><strong>15 Years, One Beach.</strong> Jaffa from the same Tel Aviv beach, every year from 2012 to 2026, on 12 iPhone models from the iPhone 4S to the iPhone 16 Pro Max. <a href="/jaffa-15-years/">See the series →</a></li>
-<li><strong>10,000+ reactions.</strong> “Ground Contact” reached more than 10,000 reactions on the Us&amp;Art community (July 2024).</li>
+<li><strong>40,500 likes.</strong> “Ground Contact” reached about 40,500 likes and 1,800 shares on the Us&amp;Art community (July 2024).</li>
 <li><strong>Press.</strong> Bored Panda, Yahoo, Channel 13, Ynet, Yedioth Ahronoth, Kan, N12, Mako, Maariv, Walla, Israel Hayom, Time Out, Artsy.</li>
 <li><strong>Editions.</strong> Super Premium works in editions of 7; Premium in editions of 25; every work signed with a Certificate of Authenticity.</li>
 <li><strong>Collected.</strong> Works in private homes across Israel; listed on Saatchi Art; collector stories published on the site.</li>
