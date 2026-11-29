@@ -1,0 +1,27 @@
+name: diag-google
+on:
+  push:
+    branches: [diag/google-check]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch as Googlebot
+        run: |
+          GB='Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+          GV='Googlebot-Video/1.0'
+          for u in /robots.txt /video-sitemap.xml /he/videos/15-years-one-beach/ /videos/15-years-one-beach/ /he/videos/the-city-below/ /he/videos/golden-hour/ /he/videos/the-scarlet-thread/ /videos/walking-through-fire/; do
+            r=$(curl -s -o /tmp/b -w '%{http_code} %{content_type} %{size_download}' -A "$GB" "https://eranchief.com$u")
+            xr=$(curl -s -D - -o /dev/null -A "$GB" "https://eranchief.com$u" | grep -i -E '^(x-robots-tag|cf-mitigated|server|cf-cache-status):' | tr '\r\n' '  ')
+            echo "::notice title=PAGE $u::$r | $xr"
+          done
+          curl -s -A "$GB" https://eranchief.com/video-sitemap.xml -o /tmp/vs.xml
+          echo "::notice title=VIDEO SITEMAP::entries=$(grep -c '<video:video>' /tmp/vs.xml) thescarlet=$(grep -c the-scarlet-thread /tmp/vs.xml) jaffa=$(grep -c 15-years-one-beach /tmp/vs.xml)"
+          for v in /jaffa-15-years/video/journey-sound.mp4 /assets/film/the-city-below.mp4 /assets/film/golden-hour.mp4 /assets/film/the-scarlet-thread.mp4 /assets/walking-through-fire.mp4; do
+            h=$(curl -s -I -A "$GV" "https://eranchief.com$v" | grep -i -E '^(HTTP|content-type|content-length|accept-ranges|x-robots-tag|cf-cache-status|cache-control)' | tr '\r\n' '  ')
+            rg=$(curl -s -o /dev/null -w '%{http_code} bytes=%{size_download}' -r 0-1023 -A "$GV" "https://eranchief.com$v")
+            echo "::notice title=VIDEO $v::HEAD: $h | RANGE 0-1023: $rg"
+          done
+          for t in /jaffa-15-years/video/journey-sound-poster.jpg /assets/film/the-city-below-poster.jpg; do
+            echo "::notice title=THUMB $t::$(curl -s -o /dev/null -w '%{http_code} %{content_type} %{size_download}' -A "$GB" "https://eranchief.com$t")"
+          done
