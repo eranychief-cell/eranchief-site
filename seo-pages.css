@@ -215,3 +215,4 @@ html[dir="rtl"] .featured-proof strong{direction:rtl;text-align:right}
 @media(max-width:800px){.buy-sticky .seo-cta{display:flex;justify-content:space-between;align-items:center;gap:12px}}
 
 .product-details h1 + .featured-proof{margin:6px 0 18px}
+.stories-proof{display:inline-block;margin:-6px 0 18px;font-size:14px;color:#121212;text-decoration:underline;text-underline-offset:3px}
