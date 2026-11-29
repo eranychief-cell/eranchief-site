@@ -16,7 +16,11 @@ const sessionValue = async token => {
 const STORY_FIRST = ['3e071619-375e-458d-b64a-e91036085f1b','48aec262-85e3-4328-9893-719105176847','f3f6e3d8-7a4a-4d2c-9d95-5652903b79cc','c5c6e1e0-2fe1-4019-ab47-c97b88fae0d7'];
 const STORY_LAST = ['c8b358b5-ac92-4a12-8546-efbf4bfcdfb5'];
 const storyRank = id => STORY_FIRST.includes(id) ? STORY_FIRST.indexOf(id) : STORY_LAST.includes(id) ? 1000 + STORY_LAST.indexOf(id) : 500;
+// Artwork names corrected after submission (the form has a free-text field). Idit wrote only "תמונה";
+// the artist identified the work as no. 12 "Splash of Life" from his photo (29.11.2026).
+const ARTWORK_FIX = {'f3f6e3d8-7a4a-4d2c-9d95-5652903b79cc':'Splash of Life'};
 export const orderStories = (rows, artwork) => {
+  rows = rows.map(r => ARTWORK_FIX[r.id] ? {...r, artwork: ARTWORK_FIX[r.id]} : r);
   const same = r => artwork && String(r.artwork || '').trim().toLowerCase() === String(artwork).trim().toLowerCase() ? 0 : 1;
   return [...rows].sort((a, b) => same(a) - same(b) || storyRank(a.id) - storyRank(b.id) || String(b.created_at || '').localeCompare(String(a.created_at || '')));
 };
