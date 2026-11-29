@@ -207,3 +207,9 @@ html[dir="rtl"] .featured-proof strong{direction:rtl;text-align:right}
 .bio-series-links { display:flex; flex-wrap:wrap; gap:8px 14px; }
 .bio-series-links a { color:#121212; text-decoration:underline; text-underline-offset:3px; font-weight:600; }
 @media (max-width:640px){ .bio-series { grid-template-columns:1fr; padding:10px; } .bio-series h2 { font-size:19px; } }
+
+/* Artwork pages: trust row under the price, and a buy bar that stays at the bottom on phones */
+.trust-row{list-style:none;margin:6px 0 18px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:13.5px;line-height:1.35;color:#3b3833}
+.trust-row li{position:relative;padding-inline-start:20px}
+.trust-row li::before{content:"✓";position:absolute;inset-inline-start:0;top:0;font-weight:700;color:#121212}
+@media(max-width:800px){.buy-sticky .seo-cta{display:flex;justify-content:space-between;align-items:center;gap:12px}}
