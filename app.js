@@ -21,7 +21,7 @@ const lateNightWorks = [
   {id:48,title:'Uncontained',category:'late-night',image:'assets/late_uncontained.jpg'},
   {id:49,title:'Broken Reflection',category:'late-night',image:'assets/late_broken_reflection.jpg'},
   {id:50,title:'Into the Frame',category:'late-night',image:'assets/late_into_the_frame.jpg'},
-  {id:51,title:'Ground Contact',category:'super',image:'assets/late_ground_contact.jpg',featured:{publisher:'Us&Art',reactions:'10,000+',shares:'1,800+',url:'https://www.facebook.com/story.php?story_fbid=491369046908435&id=100081060326915'}},
+  {id:51,title:'Ground Contact',category:'super',image:'assets/late_ground_contact.jpg',featured:{publisher:'Us&Art',reactions:'40.5K',primaryLabel:'likes',secondary:'1.8K',secondaryLabel:'shares',url:'https://www.facebook.com/story.php?story_fbid=491369046908435&id=100081060326915'}},
   {id:53,title:'Unveiled',category:'late-night',image:'assets/late_unveiled.jpg'},
   {id:54,title:'Carry Nothing',category:'late-night',image:'assets/late_carry_nothing.jpg'}
 ];
