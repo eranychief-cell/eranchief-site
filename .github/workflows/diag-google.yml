@@ -13,7 +13,7 @@ jobs:
           for u in /robots.txt /video-sitemap.xml /he/videos/15-years-one-beach/ /videos/15-years-one-beach/ /he/videos/the-city-below/ /he/videos/golden-hour/ /he/videos/the-scarlet-thread/ /videos/walking-through-fire/; do
             r=$(curl -s -o /tmp/b -w '%{http_code} %{content_type} %{size_download}' -A "$GB" "https://eranchief.com$u")
             xr=$(curl -s -D - -o /dev/null -A "$GB" "https://eranchief.com$u" | grep -i -E '^(x-robots-tag|cf-mitigated|server|cf-cache-status):' | tr '\r\n' '  ')
-            echo "::notice title=PAGE $u::$r | $xr"
+            echo "PAGE $u $r $xr"
           done
           curl -s -A "$GB" https://eranchief.com/video-sitemap.xml -o /tmp/vs.xml
           echo "::notice title=VIDEO SITEMAP::entries=$(grep -c '<video:video>' /tmp/vs.xml) thescarlet=$(grep -c the-scarlet-thread /tmp/vs.xml) jaffa=$(grep -c 15-years-one-beach /tmp/vs.xml)"
