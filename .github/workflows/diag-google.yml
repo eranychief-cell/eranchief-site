@@ -6,15 +6,18 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - name: Fetch videos as Googlebot-Video
+      - name: Check live film pages for embedUrl and video files
         run: |
-          GV='Googlebot-Video/1.0'
-          echo "::notice title=BUILD::$(curl -s https://eranchief.com/__build)"
-          for v in /jaffa-15-years/video/journey-sound-web.mp4 /films/the-city-below.mp4 /films/the-scarlet-thread.mp4 /films/chain-reaction.mp4 /films/golden-hour.mp4 /films/wet-paint.mp4 /films/she-called-the-rain.mp4; do
-            h=$(curl -s -I -A "$GV" "https://eranchief.com$v" | grep -i -E '^(HTTP|content-type|content-length|accept-ranges|cache-control)' | tr '\r\n' '  ')
+          GV='Googlebot-Video/1.0'; GB='Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+          for p in /videos/wet-paint/ /he/videos/wet-paint/ /he/videos/she-called-the-rain/ /videos/golden-hour/ /he/videos/the-city-below/ /videos/15-years-one-beach/ /he/videos/15-years-one-beach/ /he/videos/the-scarlet-thread/; do
+            html=$(curl -s -A "$GB" "https://eranchief.com$p?v=$(date +%s)")
+            code=$(curl -s -o /dev/null -w '%{http_code}' -A "$GB" "https://eranchief.com$p")
+            e=$(printf '%s' "$html" | grep -o 'embedUrl' | wc -l)
+            c=$(printf '%s' "$html" | grep -o 'contentUrl":"[^"]*' | head -1)
+            echo "::notice title=PAGE $p::status=$code embedUrl_count=$e $c"
+          done
+          for v in /films/wet-paint.mp4 /films/she-called-the-rain.mp4 /jaffa-15-years/video/journey-sound-web.mp4; do
             rg=$(curl -s -D /tmp/h -o /dev/null -w '%{http_code} bytes=%{size_download}' -r 0-1023 -A "$GV" "https://eranchief.com$v")
             cr=$(grep -i '^content-range' /tmp/h | tr -d '\r')
-            echo "::notice title=VIDEO $v::HEAD: $h | RANGE: $rg $cr"
+            echo "::notice title=VIDEO $v::RANGE: $rg $cr"
           done
-          p=$(curl -s https://eranchief.com/he/videos/15-years-one-beach/ | grep -o 'contentUrl":"[^"]*' | head -1)
-          echo "::notice title=PAGE jaffa he::$p"
