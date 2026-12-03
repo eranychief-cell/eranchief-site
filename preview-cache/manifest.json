@@ -199,6 +199,125 @@
    ]
   ]
  },
+ "assets/work_226_siesta.jpg": {
+  "hash": "a77f002be28e3ab0e429b9337b0fc4262589e403952a2b564d7d12ea9f1ccc24",
+  "variants": [
+   [
+    480,
+    "/assets/card-previews/work_226_siesta-480.webp"
+   ],
+   [
+    960,
+    "/assets/card-previews/work_226_siesta-960.webp"
+   ],
+   [
+    1440,
+    "/assets/card-previews/work_226_siesta-1440.webp"
+   ]
+  ]
+ },
+ "assets/work_225_the_waiting_room.jpg": {
+  "hash": "d46137749c871ec78fe465d97b107fceff46a0908ff931114c141ff59ac39658",
+  "variants": [
+   [
+    480,
+    "/assets/card-previews/work_225_the_waiting_room-480.webp"
+   ],
+   [
+    960,
+    "/assets/card-previews/work_225_the_waiting_room-960.webp"
+   ],
+   [
+    1440,
+    "/assets/card-previews/work_225_the_waiting_room-1440.webp"
+   ]
+  ]
+ },
+ "assets/work_224_those_were_the_days.jpg": {
+  "hash": "d69b935ff0cd5f5d5cecdec1f557c8b528e9eabeaf20bbee39a8263e33d75e51",
+  "variants": [
+   [
+    480,
+    "/assets/card-previews/work_224_those_were_the_days-480.webp"
+   ],
+   [
+    960,
+    "/assets/card-previews/work_224_those_were_the_days-960.webp"
+   ],
+   [
+    1440,
+    "/assets/card-previews/work_224_those_were_the_days-1440.webp"
+   ]
+  ]
+ },
+ "assets/work_223_double_shot.jpg": {
+  "hash": "5a07881c650469d882ffc9bc47a53e83dfc2117a0b1496d701559f96a3af8260",
+  "variants": [
+   [
+    480,
+    "/assets/card-previews/work_223_double_shot-480.webp"
+   ],
+   [
+    960,
+    "/assets/card-previews/work_223_double_shot-960.webp"
+   ],
+   [
+    1440,
+    "/assets/card-previews/work_223_double_shot-1440.webp"
+   ]
+  ]
+ },
+ "assets/work_222_a_little_bird_told_me.jpg": {
+  "hash": "576f8fd712f383ef57c09bdcd14824aeee466834462b03487a5ac8f2f1883542",
+  "variants": [
+   [
+    480,
+    "/assets/card-previews/work_222_a_little_bird_told_me-480.webp"
+   ],
+   [
+    960,
+    "/assets/card-previews/work_222_a_little_bird_told_me-960.webp"
+   ],
+   [
+    1440,
+    "/assets/card-previews/work_222_a_little_bird_told_me-1440.webp"
+   ]
+  ]
+ },
+ "assets/work_221_book_club.jpg": {
+  "hash": "e041f7c5b6a531e49536a3c951d5d554a66ab3220295ecd21aafcb167b964fee",
+  "variants": [
+   [
+    480,
+    "/assets/card-previews/work_221_book_club-480.webp"
+   ],
+   [
+    960,
+    "/assets/card-previews/work_221_book_club-960.webp"
+   ],
+   [
+    1440,
+    "/assets/card-previews/work_221_book_club-1440.webp"
+   ]
+  ]
+ },
+ "assets/work_220_la_dolce_vespa.jpg": {
+  "hash": "7226a897a6d788bd69ab66cf7b4c3ea8b6300bfe26d342daff551d44a39d81dd",
+  "variants": [
+   [
+    480,
+    "/assets/card-previews/work_220_la_dolce_vespa-480.webp"
+   ],
+   [
+    960,
+    "/assets/card-previews/work_220_la_dolce_vespa-960.webp"
+   ],
+   [
+    1440,
+    "/assets/card-previews/work_220_la_dolce_vespa-1440.webp"
+   ]
+  ]
+ },
  "assets/work_219_lightning_strikes_twice.jpg": {
   "hash": "90560d47ecfed33dfc93664d3301a2e2ca4c6fde8825bb8aee9d5963b3299479",
   "variants": [
