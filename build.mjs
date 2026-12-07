@@ -1028,3 +1028,71 @@ async function withStories(request, response, env) {
 }
 export default { async fetch(request, env) { return withPixel(request, await withStories(request, await route(request, env), env)); } };
 `);
+
+// ---- Press-visitor landing page (Hebrew): /hello/ ----
+{
+  const pick=[219,142,51,216,214,85].map(id=>works.find(w=>w.id===id)).filter(Boolean);
+  const heT=w=>w.titleHe||w.title;
+  const cards=pick.map(w=>`<a class="lp-card" href="/he/artworks/${artworkSlug(w)}/"><img src="/${w.image}" alt="${esc(heT(w))} — צילום של ערן ירושלמי (CHIEF)" loading="lazy"><span class="lp-t">${esc(heT(w))}</span><span class="lp-p">החל מ־<bdi>₪${startingPrice(w).toLocaleString('en-US')}</bdi></span></a>`).join('');
+  const wa='https://wa.me/972507123109';
+  const html=`<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ערן ירושלמי (CHIEF) · 17 שנה, רק אייפון</title>
+<meta name="description" content="צילומי אמנות של ערן ירושלמי (CHIEF): הים של תל אביב ויפו, 17 שנה רק באייפון. הדפסים חתומים עם תעודת מקוריות, החל מ־₪990.">
+<link rel="canonical" href="${site}/hello/"><link rel="icon" href="/assets/favicon.ico">
+<meta property="og:title" content="ערן ירושלמי (CHIEF) · 17 שנה, רק אייפון"><meta property="og:image" content="${site}/${pick[0].image}"><meta property="og:url" content="${site}/hello/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Rubik,system-ui,sans-serif;background:#0b0b0b;color:#f2f2f2;line-height:1.6}
+a{color:inherit}
+.lp-hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;background:#000 url('/${pick[0].image}') center/cover no-repeat}
+.lp-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.88) 8%,rgba(0,0,0,.15) 60%,rgba(0,0,0,.35))}
+.lp-hero>div{position:relative;z-index:1;padding:28px 22px 40px;max-width:760px}
+.lp-kicker{letter-spacing:.18em;font-size:.78rem;opacity:.8;margin:0 0 10px}
+h1{font-size:clamp(2.2rem,9vw,4.2rem);line-height:1.05;margin:0 0 12px;font-weight:800}
+.lp-sub{font-size:1.15rem;margin:0 0 24px;opacity:.92}
+.lp-btns{display:flex;flex-wrap:wrap;gap:12px}
+.lp-btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none}
+.lp-btn.main{background:#fff;color:#000}.lp-btn.ghost{border:1.5px solid #fff}
+section{padding:46px 22px;max-width:1100px;margin:0 auto}
+h2{font-size:1.7rem;margin:0 0 14px}
+.lp-press{text-align:center;padding:26px 22px;border-bottom:1px solid #222}
+.lp-press p{margin:0 0 8px;font-size:.8rem;letter-spacing:.15em;opacity:.6}
+.lp-press div{font-weight:600;font-size:1.05rem;opacity:.9;word-spacing:.3em}
+.lp-story p{font-size:1.08rem;max-width:680px;opacity:.9}
+.lp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:800px){.lp-grid{grid-template-columns:repeat(3,1fr)}}
+.lp-card{text-decoration:none;display:flex;flex-direction:column;background:#151515;border-radius:10px;overflow:hidden}
+.lp-card img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.lp-t{padding:10px 12px 0;font-weight:600}.lp-p{padding:2px 12px 12px;opacity:.75;font-size:.92rem}
+.lp-trust{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:800px){.lp-trust{grid-template-columns:repeat(4,1fr)}}
+.lp-trust div{background:#151515;border-radius:10px;padding:16px}.lp-trust b{display:block;margin-bottom:4px}
+.lp-cta{text-align:center;background:#151515;border-radius:14px}
+.lp-cta p{opacity:.85;max-width:560px;margin:0 auto 20px}
+footer{text-align:center;padding:30px 22px 50px;opacity:.7;font-size:.9rem}
+</style></head><body>
+<header class="lp-hero"><div>
+<p class="lp-kicker">ERAN YERUSHALMI · CHIEF</p>
+<h1>ערן ירושלמי<br>(CHIEF)</h1>
+<p class="lp-sub">17 שנה. רק אייפון. הים של תל אביב ויפו, כמו שלא ראיתם אותו.</p>
+<div class="lp-btns"><a class="lp-btn main" href="#works">לעבודות למכירה</a><a class="lp-btn ghost" href="${wa}">הדמיה חינם על הקיר שלך</a></div>
+</div></header>
+<div class="lp-press"><p>פורסם ב</p><div>${['ערוץ 13','ynet','N12','mako','Time Out','Culture Trip','Bored Panda'].map(x=>`<span style="white-space:nowrap">${x}</span>`).join(' · ')}</div></div>
+<section class="lp-story"><h2>15 שנה, חוף אחד</h2>
+<p>מ־2012 ועד היום אני חוזר לאותו חוף בתל אביב ומצלם את יפו מעבר למים. יפו נשארת. תל אביב גדלה. והשמיים אף פעם לא אותו דבר. כל צילום צולם ונערך באייפון.</p>
+<p><a href="/he/jaffa-15-years/">לסדרה המלאה ←</a></p></section>
+<section id="works"><h2>עבודות נבחרות למכירה</h2><div class="lp-grid">${cards}</div>
+<p style="margin-top:18px"><a href="/he/">לכל העבודות בגלריה ←</a></p></section>
+<section><h2>איך זה עובד</h2><div class="lp-trust">
+<div><b>חתום ומקורי</b>כל הדפס חתום ומגיע עם תעודת מקוריות.</div>
+<div><b>מהדורות מוגבלות</b>חלק מהעבודות במהדורה מוגבלת של 25 עותקים בסך הכול.</div>
+<div><b>תשלום מאובטח באתר</b>כרטיס אשראי, ביט או PayBox.</div>
+<div><b>עד הבית</b>אספקה עד 14 ימי עסקים. משלוח חינם בעבודות הפרימיום.</div>
+</div></section>
+<section class="lp-cta"><h2>לא בטוחים מה יתאים לקיר?</h2>
+<p>שלחו לי תמונה של הקיר בוואטסאפ, ותוך 24 שעות תקבלו הדמיה של 2–3 עבודות עליו. בחינם.</p>
+<a class="lp-btn main" href="${wa}">שליחת תמונה בוואטסאפ</a></section>
+<footer>ערן ירושלמי (CHIEF) · תל אביב<br><a href="/he/">eranchief.com</a> · <a href="https://www.instagram.com/eranychief/">@eranychief</a></footer>
+</body></html>`;
+  await mkdir('dist/client/hello',{recursive:true}); await writeFile('dist/client/hello/index.html',html);
+}
