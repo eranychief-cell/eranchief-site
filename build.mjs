@@ -790,7 +790,7 @@ for (const [file,he] of [['dist/client/he/eran-yerushalmi-photographer/index.htm
     ['Based in','Tel Aviv, Israel'],
     ['Subjects','Sea, light, after-rain reflections, Tel Aviv, dance and the figure, surreal photography'],
     ['Featured by','Bored Panda, Yahoo, Channel 13, Ynet, N12, Mako, Tel Aviv–Yafo Municipality, Walla, Israel Hayom, Time Out, Kan, ISRAEL21c and Artsy'],
-    ['Exhibitions','<a href="https://archive.israel21c.org/tel-aviv-fanta-sea/" target="_blank" rel="noopener">FANTASEA</a>, solo exhibition at the Ramat Aviv Mall gallery (2014); Urban Tel Aviv on Artsy (2019); solo pop-up exhibition in Tel Aviv, covered by Maariv (2022); <a href="https://www.instagram.com/share/BCSWJfZWTm" target="_blank" rel="noopener"><bdi dir="rtl">אזרחים. אזרחיות.</bdi></a> (Citizens), a group exhibition by the Tel Aviv-Yafo Municipality and the PHOTO IS:RAEL festival, Tel Aviv Cinematheque (2026)'],
+    ['Exhibitions','<a href="https://archive.israel21c.org/tel-aviv-fanta-sea/" target="_blank" rel="noopener">FANTASEA</a>, solo exhibition at the Ramat Aviv Mall gallery (2014); Urban Tel Aviv on Artsy (2019); solo pop-up exhibition in Tel Aviv, covered by Maariv (2022); <a href="https://www.instagram.com/share/BCSWJfZWTm" target="_blank" rel="noopener">“Ezrachim. Ezrachiyot.”</a> (Citizens), a group exhibition by the Tel Aviv-Yafo Municipality and the PHOTO IS:RAEL festival, Tel Aviv Cinematheque (2026)'],
     ['Award','Winner, "Photos of the Season" competition, Big Brother Israel'],
     ['Buy work','On the official website eranchief.com: Paper Edition from ₪249, canvas from ₪990, and numbered collector editions (25 or 7 copies in total per work) with a signed Certificate of Authenticity'],
   ];
