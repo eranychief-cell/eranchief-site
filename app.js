@@ -3,6 +3,8 @@ const standardWorks = [
 ].map((w,i)=>({id:i+1,title:w[0],category:w[1],image:`assets/site_work_${String(i+1).padStart(2,'0')}.jpg`,soldEditions:i+1===11?1:0}));
 // Work 20 renamed 15.11.2026 (was The City Beneath, too close to the film The City Below); the slug keeps its URL.
 Object.assign(standardWorks.find(w=>w.id===20),{titleHe:'הפוך בשינקין',slug:'the-city-beneath-20'});
+// Hebrew title for work 18 approved 11.12.2026.
+Object.assign(standardWorks.find(w=>w.id===18),{titleHe:'ביצי חופש'});
 standardWorks.find(w=>w.id===2).featured={publisher:'State of Israel',reactions:'8,207',primaryLabel:'likes',secondary:'114',secondaryLabel:'comments',url:'https://www.instagram.com/p/BuZDjnPlIOV/'};
 standardWorks.find(w=>w.id===16).featured={publisher:'Tel Aviv',reactions:'5,700+',primaryLabel:'likes',secondary:'85',secondaryLabel:'comments',url:'https://www.instagram.com/p/Bi7S6Axj_sR/'};
 standardWorks.find(w=>w.id===19).featured={publisher:'Tel Aviv',reactions:'3,755',primaryLabel:'likes',secondary:'47',secondaryLabel:'comments',url:'https://www.instagram.com/p/BsWF7UxBfzZ/'};
@@ -11,7 +13,8 @@ const squareWorks = [
   {id:40,title:'Watching You',category:'square',image:'assets/square_watching_you.jpg',sizeMode:'fixed70'},
   {id:41,title:'The Secret Garden',category:'square',image:'assets/square_secret_garden.jpg'},
   {id:42,title:'Flower Face',category:'square',image:'assets/square_flower_face.jpg'},
-  {id:43,title:"The Sea's Sign",category:'square',image:'assets/square_seas_sign.jpg',sizeMode:'fixed70'},
+  // Work 43 renamed 11.12.2026 (was The Sea's Sign); the slug keeps its URL.
+  {id:43,title:'A Guiding Hand',titleHe:'יד מכוונת',slug:'the-sea-s-sign-43',category:'square',image:'assets/square_seas_sign.jpg',sizeMode:'fixed70'},
   {id:44,title:'Before the Bloom',titleHe:'לפני הפריחה',slug:'blooming-dance-44',category:'square',image:'assets/square_blooming_dance.jpg'}
 ];
 const lateNightWorks = [
