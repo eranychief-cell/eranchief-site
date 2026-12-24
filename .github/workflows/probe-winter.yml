@@ -1,0 +1,11 @@
+name: probe-winter
+on: push
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in "/" "/he/paper-edition/" "/paper-edition/" "/paper-edition-data.js" "/assets/paper-21-the-house-of-the-sun.jpg"; do
+            c=$(curl -s -o /tmp/p -w "%{http_code}" "https://eranchief.com$u?v=$RANDOM")
+            echo "::notice::$u $c house=$(grep -c 'House of the Sun\|הבית של השמש' /tmp/p) jan=$(grep -c '2027-01-25\|25 January 2027\|25 בינואר' /tmp/p)"
+          done
