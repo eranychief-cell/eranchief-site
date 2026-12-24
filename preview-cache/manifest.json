@@ -1,201 +1,201 @@
 {
- "assets/paper-19-bad-hair-day.jpg": {
-  "hash": "8c2115abfec6b14abaa4d668433a0787a6670bcd945a1dd38ae685bbbb885ade",
+ "assets/paper-21-the-house-of-the-sun.jpg": {
+  "hash": "539985dda1dd8ab73e657ed7e1cad3a1c1d96cbc984c3bba546fedc396380208",
   "variants": [
    [
     160,
-    "/assets/card-previews/paper-19-bad-hair-day-160.webp"
+    "/assets/card-previews/paper-21-the-house-of-the-sun-160.webp"
    ],
    [
     320,
-    "/assets/card-previews/paper-19-bad-hair-day-320.webp"
+    "/assets/card-previews/paper-21-the-house-of-the-sun-320.webp"
    ],
    [
     480,
-    "/assets/card-previews/paper-19-bad-hair-day-480.webp"
+    "/assets/card-previews/paper-21-the-house-of-the-sun-480.webp"
    ],
    [
     960,
-    "/assets/card-previews/paper-19-bad-hair-day-960.webp"
+    "/assets/card-previews/paper-21-the-house-of-the-sun-960.webp"
    ],
    [
     1350,
-    "/assets/card-previews/paper-19-bad-hair-day-1350.webp"
+    "/assets/card-previews/paper-21-the-house-of-the-sun-1350.webp"
    ]
   ]
  },
- "assets/paper-20-terminal-3.jpg": {
-  "hash": "28a843c6df0ea4d19a12f163e7f0e90e7a9ff383280a4b8827392c46dbcada57",
+ "assets/paper-22-sublet.jpg": {
+  "hash": "73da07479b461d0ba4810a995537eb1d4413dd00268d365a628edfb11f57005d",
   "variants": [
    [
     160,
-    "/assets/card-previews/paper-20-terminal-3-160.webp"
+    "/assets/card-previews/paper-22-sublet-160.webp"
    ],
    [
     320,
-    "/assets/card-previews/paper-20-terminal-3-320.webp"
+    "/assets/card-previews/paper-22-sublet-320.webp"
    ],
    [
     480,
-    "/assets/card-previews/paper-20-terminal-3-480.webp"
+    "/assets/card-previews/paper-22-sublet-480.webp"
    ],
    [
     960,
-    "/assets/card-previews/paper-20-terminal-3-960.webp"
-   ],
-   [
-    1308,
-    "/assets/card-previews/paper-20-terminal-3-1308.webp"
-   ]
-  ]
- },
- "assets/paper-11-jaffa-melts-into-the-sand.jpg": {
-  "hash": "cd61b864e202244cc0b45119f340d6d2c44a6b1d62ce2bb5d45ee35690a7c822",
-  "variants": [
-   [
-    160,
-    "/assets/card-previews/paper-11-jaffa-melts-into-the-sand-160.webp"
-   ],
-   [
-    320,
-    "/assets/card-previews/paper-11-jaffa-melts-into-the-sand-320.webp"
-   ],
-   [
-    480,
-    "/assets/card-previews/paper-11-jaffa-melts-into-the-sand-480.webp"
-   ],
-   [
-    960,
-    "/assets/card-previews/paper-11-jaffa-melts-into-the-sand-960.webp"
+    "/assets/card-previews/paper-22-sublet-960.webp"
    ],
    [
     1350,
-    "/assets/card-previews/paper-11-jaffa-melts-into-the-sand-1350.webp"
+    "/assets/card-previews/paper-22-sublet-1350.webp"
    ]
   ]
  },
- "assets/paper-12-the-last-wave-is-his.jpg": {
-  "hash": "716dcb2d6cf98c320e77d0e56b5103813beab0f3d1a7baad7a0094c221e55736",
+ "assets/paper-23-protected-tenant.jpg": {
+  "hash": "977efa5a407d57aa4f6fd3231d00bfdb34d4568c0ad2540af85fe49cfc6570d8",
   "variants": [
    [
     160,
-    "/assets/card-previews/paper-12-the-last-wave-is-his-160.webp"
+    "/assets/card-previews/paper-23-protected-tenant-160.webp"
    ],
    [
     320,
-    "/assets/card-previews/paper-12-the-last-wave-is-his-320.webp"
+    "/assets/card-previews/paper-23-protected-tenant-320.webp"
    ],
    [
     480,
-    "/assets/card-previews/paper-12-the-last-wave-is-his-480.webp"
+    "/assets/card-previews/paper-23-protected-tenant-480.webp"
    ],
    [
     960,
-    "/assets/card-previews/paper-12-the-last-wave-is-his-960.webp"
-   ],
-   [
-    1440,
-    "/assets/card-previews/paper-12-the-last-wave-is-his-1440.webp"
-   ]
-  ]
- },
- "assets/paper-13-the-sky-opened-over-jaffa.jpg": {
-  "hash": "88f0a27254fc58a4b232ab7950e4bc74fcf8c317cd7800cea16502e68b111767",
-  "variants": [
-   [
-    160,
-    "/assets/card-previews/paper-13-the-sky-opened-over-jaffa-160.webp"
-   ],
-   [
-    320,
-    "/assets/card-previews/paper-13-the-sky-opened-over-jaffa-320.webp"
-   ],
-   [
-    480,
-    "/assets/card-previews/paper-13-the-sky-opened-over-jaffa-480.webp"
-   ],
-   [
-    960,
-    "/assets/card-previews/paper-13-the-sky-opened-over-jaffa-960.webp"
+    "/assets/card-previews/paper-23-protected-tenant-960.webp"
    ],
    [
     1350,
-    "/assets/card-previews/paper-13-the-sky-opened-over-jaffa-1350.webp"
+    "/assets/card-previews/paper-23-protected-tenant-1350.webp"
    ]
   ]
  },
- "assets/paper-14-the-towers-drank-the-sky.jpg": {
-  "hash": "c5dc4cd91c3429d8221538bd63e146f25d2f0f26694b97b67b5ac3ff8cb59b19",
+ "assets/paper-24-the-elephant-in-the-room.jpg": {
+  "hash": "2c3aaf17104a50dfd7ea6eb7b4d811e639020dfc00e8b4390c86199582793b3a",
   "variants": [
    [
     160,
-    "/assets/card-previews/paper-14-the-towers-drank-the-sky-160.webp"
+    "/assets/card-previews/paper-24-the-elephant-in-the-room-160.webp"
    ],
    [
     320,
-    "/assets/card-previews/paper-14-the-towers-drank-the-sky-320.webp"
+    "/assets/card-previews/paper-24-the-elephant-in-the-room-320.webp"
    ],
    [
     480,
-    "/assets/card-previews/paper-14-the-towers-drank-the-sky-480.webp"
+    "/assets/card-previews/paper-24-the-elephant-in-the-room-480.webp"
    ],
    [
     960,
-    "/assets/card-previews/paper-14-the-towers-drank-the-sky-960.webp"
+    "/assets/card-previews/paper-24-the-elephant-in-the-room-960.webp"
+   ],
+   [
+    1350,
+    "/assets/card-previews/paper-24-the-elephant-in-the-room-1350.webp"
+   ]
+  ]
+ },
+ "assets/paper-25-last-one-out-lights-off.jpg": {
+  "hash": "91038b67cd09046aad5a1d165b09c3e6af512582b7b32b0b94ef844f750e7e96",
+  "variants": [
+   [
+    160,
+    "/assets/card-previews/paper-25-last-one-out-lights-off-160.webp"
+   ],
+   [
+    320,
+    "/assets/card-previews/paper-25-last-one-out-lights-off-320.webp"
+   ],
+   [
+    480,
+    "/assets/card-previews/paper-25-last-one-out-lights-off-480.webp"
+   ],
+   [
+    960,
+    "/assets/card-previews/paper-25-last-one-out-lights-off-960.webp"
    ],
    [
     1440,
-    "/assets/card-previews/paper-14-the-towers-drank-the-sky-1440.webp"
+    "/assets/card-previews/paper-25-last-one-out-lights-off-1440.webp"
    ]
   ]
  },
- "assets/paper-15-the-rope-that-leads-to-the-sun.jpg": {
-  "hash": "af3fd7b7b47ad403d6fe4566d69e75b68332b8fedd4616c7f15e935387e74f1e",
+ "assets/paper-26-say-cheese.jpg": {
+  "hash": "f1907237d92f1e3a21994471322123cfc30368b163cde41f7787e5521681b81a",
   "variants": [
    [
     160,
-    "/assets/card-previews/paper-15-the-rope-that-leads-to-the-sun-160.webp"
+    "/assets/card-previews/paper-26-say-cheese-160.webp"
    ],
    [
     320,
-    "/assets/card-previews/paper-15-the-rope-that-leads-to-the-sun-320.webp"
+    "/assets/card-previews/paper-26-say-cheese-320.webp"
    ],
    [
     480,
-    "/assets/card-previews/paper-15-the-rope-that-leads-to-the-sun-480.webp"
+    "/assets/card-previews/paper-26-say-cheese-480.webp"
    ],
    [
     960,
-    "/assets/card-previews/paper-15-the-rope-that-leads-to-the-sun-960.webp"
-   ],
-   [
-    1349,
-    "/assets/card-previews/paper-15-the-rope-that-leads-to-the-sun-1349.webp"
-   ]
-  ]
- },
- "assets/paper-16-someone-had-to-shoot-it.jpg": {
-  "hash": "1218d538498fb7d8267b071aed7df8504af1b98e8866066c5a04a4f029bf7264",
-  "variants": [
-   [
-    160,
-    "/assets/card-previews/paper-16-someone-had-to-shoot-it-160.webp"
-   ],
-   [
-    320,
-    "/assets/card-previews/paper-16-someone-had-to-shoot-it-320.webp"
-   ],
-   [
-    480,
-    "/assets/card-previews/paper-16-someone-had-to-shoot-it-480.webp"
-   ],
-   [
-    960,
-    "/assets/card-previews/paper-16-someone-had-to-shoot-it-960.webp"
+    "/assets/card-previews/paper-26-say-cheese-960.webp"
    ],
    [
     1440,
-    "/assets/card-previews/paper-16-someone-had-to-shoot-it-1440.webp"
+    "/assets/card-previews/paper-26-say-cheese-1440.webp"
+   ]
+  ]
+ },
+ "assets/paper-27-blood-orange.jpg": {
+  "hash": "920c91730377b58d1bd0ba026166fadd8cc9da20dbf84be5e79dbbad395aa997",
+  "variants": [
+   [
+    160,
+    "/assets/card-previews/paper-27-blood-orange-160.webp"
+   ],
+   [
+    320,
+    "/assets/card-previews/paper-27-blood-orange-320.webp"
+   ],
+   [
+    480,
+    "/assets/card-previews/paper-27-blood-orange-480.webp"
+   ],
+   [
+    960,
+    "/assets/card-previews/paper-27-blood-orange-960.webp"
+   ],
+   [
+    1350,
+    "/assets/card-previews/paper-27-blood-orange-1350.webp"
+   ]
+  ]
+ },
+ "assets/paper-28-front-row.jpg": {
+  "hash": "3542d604e83f66f57917037d625c990faec82161bd0c51e93d3a1bbe695805a6",
+  "variants": [
+   [
+    160,
+    "/assets/card-previews/paper-28-front-row-160.webp"
+   ],
+   [
+    320,
+    "/assets/card-previews/paper-28-front-row-320.webp"
+   ],
+   [
+    480,
+    "/assets/card-previews/paper-28-front-row-480.webp"
+   ],
+   [
+    960,
+    "/assets/card-previews/paper-28-front-row-960.webp"
+   ],
+   [
+    1350,
+    "/assets/card-previews/paper-28-front-row-1350.webp"
    ]
   ]
  },
