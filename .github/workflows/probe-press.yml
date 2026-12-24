@@ -5,5 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          c=$(curl -s -o /tmp/p -w "%{http_code}" "https://eranchief.com/press/?v=$RANDOM")
-          echo "::notice::press $c ynet=$(grep -c yokra14998566 /tmp/p) img=$(curl -s -o /dev/null -w '%{http_code}' https://eranchief.com/assets/press-yedioth-rain-man-2026.jpg)"
+          for f in wet-paint chiefs-feather she-called-the-rain; do
+            h=$(curl -sI -A "Googlebot-Video/1.0" "https://eranchief.com/films/$f.mp4" | tr -d '\r' | grep -iE "^(HTTP|content-type|content-length|accept-ranges|x-robots|cache-control)" | tr '\n' ' ')
+            r=$(curl -s -o /dev/null -w "%{http_code}" -H "Range: bytes=0-1023" "https://eranchief.com/films/$f.mp4")
+            echo "::notice::$f $h range=$r"
+          done
+          echo "::notice::robots $(curl -s https://eranchief.com/robots.txt | tr '\n' ' ' | head -c 400)"
